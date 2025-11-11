@@ -1,0 +1,29 @@
+body {
+    margin: 0;
+    
+    background-image: url('image/download.jpeg');
+    background-attachment: fixed;
+    background-size: cover;
+    
+}
+img{
+    width: 200px;
+    margin: 0px;
+    margin-left: 60px;
+    border-radius: 10px;
+    margin-top: 80px;
+    height: 250px;
+    width: 180px;
+}
+.name{
+    
+    font-family: Georgia, 'Times New Roman', Times, serif, Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 30px;
+    margin-left: 460px;
+    letter-spacing: 5px;
+}
+.container{
+    background-color:rgb(255, 210, 230);
+    margin: 0;
+    padding: 10px;
+}
